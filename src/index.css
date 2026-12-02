@@ -1,0 +1,124 @@
+
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--color-background);
+  --color-surface: var(--color-surface);
+  --color-surface-secondary: var(--color-surface-secondary);
+
+  --color-primary: var(--color-text-primary);
+  --color-secondary: var(--color-text-secondary);
+  --color-muted: var(--color-text-muted);
+
+  --color-accent: var(--color-accent);
+  --color-accent-hover: var(--color-accent-hover);
+  --color-accent-soft: var(--color-accent-soft);
+
+  --color-border: var(--color-border);
+  --color-border-strong: var(--color-border-strong);
+
+  --color-success: var(--color-success);
+  --color-danger: var(--color-danger);
+  --color-warning: var(--color-warning);
+}
+
+/* =====================================
+   LIGHT THEME
+===================================== */
+
+:root {
+  color-scheme: light;
+
+  --color-background: #F7F6F2;
+  --color-surface: #FFFFFF;
+  --color-surface-secondary: #F2F1EC;
+
+  --color-text-primary: #292D32;
+  --color-text-secondary: #77766F;
+  --color-text-muted: #A09E96;
+
+  --color-accent: #A68B65;
+  --color-accent-hover: #927653;
+  --color-accent-soft: #F2EDE5;
+
+  --color-border: #E7E5DF;
+  --color-border-strong: #D8D5CC;
+
+  --color-success: #478568;
+  --color-danger: #C15D55;
+  --color-warning: #B78A43;
+
+  --shadow-card: 0 2px 8px rgba(41, 45, 50, 0.035);
+}
+
+/* =====================================
+   DARK THEME
+===================================== */
+
+.dark {
+  color-scheme: dark;
+
+  --color-background: #17191C;
+  --color-surface: #22252A;
+  --color-surface-secondary: #292C31;
+
+  --color-text-primary: #F1F0EC;
+  --color-text-secondary: #AAA9A3;
+  --color-text-muted: #777A80;
+
+  --color-accent: #C0A47B;
+  --color-accent-hover: #D0B58C;
+  --color-accent-soft: #39332A;
+
+  --color-border: #35383D;
+  --color-border-strong: #454950;
+
+  --color-success: #6AA88B;
+  --color-danger: #D77970;
+  --color-warning: #D2A65D;
+
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* =====================================
+   GLOBAL STYLES
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: Inter, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-text-primary);
+}
