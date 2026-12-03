@@ -31,7 +31,7 @@ const navigation = [
   {
     title: 'TRANSACTIONS',
     items: [
-      { label: 'Purchases', path: '/purchases', icon: ShoppingCart },
+      { label: 'Purchases', path: '/purchase-invoices', icon: ShoppingCart },
       { label: 'Sales', path: '/sales', icon: ReceiptText },
       { label: 'Banking', path: '/banking', icon: Landmark },
     ],

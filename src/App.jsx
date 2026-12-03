@@ -10,6 +10,7 @@ import DashboardPage from './features/dashboard/Pages/DashboardPage';
 import AccountsPage from './features/accounts/Pages/AccountsPage';
 import ProductsPage from './features/products/Pages/ProductsPage';
 import ServicesPage from './features/services/pages/ServicesPage';
+import PurchaseInvoicesPage from './features/purchaseInvoices/pages/PurchaseInvoicesPage';
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
             <Route path="/accounts" element={<AccountsPage />} />
             <Route path="/products" element={<ProductsPage />} />
             <Route path="/services" element={<ServicesPage />} />
+            <Route path="/purchase-invoices" element={<PurchaseInvoicesPage />} />
           </Route>
         </Route>
 
